@@ -1,0 +1,18 @@
+# ── Node modules (never commit these) ─────────────────────────────────────────
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# ── Environment variables (contain secrets — never commit) ────────────────────
+.env
+server/.env
+client/.env
+
+# ── React production build output ─────────────────────────────────────────────
+client/build/
+
+# ── OS / editor junk ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
